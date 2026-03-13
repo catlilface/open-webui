@@ -452,7 +452,7 @@
 											type = ['', 'openapi'].includes(type) ? 'mcp' : 'openapi';
 										}}
 										type="button"
-										class=" text-xs text-gray-700 dark:text-gray-300"
+										class="text-xs text-gray-700 dark:text-gray-300"
 									>
 										{#if ['', 'openapi'].includes(type)}
 											{$i18n.t('OpenAPI')}
